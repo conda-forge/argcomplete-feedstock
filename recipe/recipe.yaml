@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: argcomplete
-  version: "3.8.0"
+  version: "3.9.1"
 
 package:
   name: argcomplete
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/argcomplete-${{ version }}.tar.gz
-  sha256: 0114d634013e11ac92cc329b3a7d886c3506e98ddc7bb23c99b1782aacc8b8bd
+  sha256: d69812b827ca8e5fb8fdac2c2732660f23bc5aa79ff2311379ae4d0c547abbe0
 
 build:
   number: 0
